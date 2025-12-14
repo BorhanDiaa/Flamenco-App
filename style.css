@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+#app {
+  padding: 20px;
+}
+
+#metronome {
+  position: relative;
+  width: 320px;
+  height: 320px;
+  margin: 0 auto 20px;
+}
+
+#dial,
+#needle {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+}
+
+#needle {
+  transform-origin: 50% 50%;
+  transform: rotate(-90deg);
+  transition: transform 0s;
+  pointer-events: none;
+}
+
+#controls button {
+  font-size: 16px;
+  padding: 8px 16px;
+  margin: 5px;
+}
+
+.speed {
+  margin-top: 10px;
+}

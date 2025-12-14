@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Flamenco Compás – Alegrías</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="app">
+
+    <div id="metronome">
+      <img src="images/dial.svg" id="dial" alt="Compás dial">
+      <img src="images/needle.svg" id="needle" alt="Needle">
+    </div>
+
+    <div id="controls">
+      <button id="playBtn">Play</button>
+      <button id="stopBtn">Stop</button>
+
+      <div class="speed">
+        <input type="range" id="speed" min="60" max="200" value="125">
+        <span id="speedValue">125</span> BPM
+      </div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
